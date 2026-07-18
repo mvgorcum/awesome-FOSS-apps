@@ -187,8 +187,10 @@
   * Slide - Advanced app for reddit. ([F-Droid](https://f-droid.org/packages/me.ccrama.redditslide/), [Source Code](https://github.com/ccrama/Slide))
 
 ## Tools
-  * [Termux](https://termux.com/) - Terminal emulator, addons available. ([F-Droid](https://f-droid.org/packages/com.termux/), [Source Code](https://github.com/termux/termux-app))
+  * [Codecks](https://github.com/vaddisrinivas/codecks) - Local-first command deck, Bluetooth trackpad, and Mac automation surface. ([APK](https://github.com/vaddisrinivas/codecks/releases), [Source Code](https://github.com/vaddisrinivas/codecks))
   * [SatStat](http://mvglasow.github.io/satstat/index.html) - Read device sensors. ([F-Droid](https://f-droid.org/packages/com.vonglasow.michael.satstat/), [Source Code](https://github.com/mvglasow/satstat))
+  * [Termux](https://termux.com/) - Terminal emulator, addons available. ([F-Droid](https://f-droid.org/packages/com.termux/), [Source Code](https://github.com/termux/termux-app))
+  * [WonderFood](https://github.com/vaddisrinivas/wonderfood) - Local-first food workspace for pantry inventory, recipes, meal planning, receipts, shopping, and nutrition notes. ([APK](https://github.com/vaddisrinivas/wonderfood/releases), [Source Code](https://github.com/vaddisrinivas/wonderfood))
 
 ### Keyboard
   * [AnySoftKeyboard](https://anysoftkeyboard.github.io/) - Keyboard with many customization options. ([F-Droid](https://f-droid.org/packages/com.menny.android.anysoftkeyboard/), [Source Code](https://github.com/AnySoftKeyboard/AnySoftKeyboard))
