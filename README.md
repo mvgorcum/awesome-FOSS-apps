@@ -100,6 +100,7 @@
   * Material Player - Material design based audio book player. ([F-Droid](https://f-droid.org/packages/de.ph1b.audiobook/), [Source Code](https://github.com/PaulWoitaschek/Voice))
 
 ### Camera
+  * [HeliosCam Pro](https://play.google.com/store/apps/details?id=com.helioscam.app) - Open-source Android cinema camera app with RAW video, Log recording, manual controls and film emulation. ([Source Code](https://github.com/pabasaraf79/HeliosCam))
   * [Open Camera](http://opencamera.sourceforge.net/) - Camera app, provides a lot of settings. ([F-Droid](https://f-droid.org/packages/net.sourceforge.opencamera/), [Source Code](https://sourceforge.net/p/opencamera/code))
 
 ### Games
