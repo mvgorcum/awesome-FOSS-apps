@@ -189,6 +189,7 @@
 ## Tools
   * [Termux](https://termux.com/) - Terminal emulator, addons available. ([F-Droid](https://f-droid.org/packages/com.termux/), [Source Code](https://github.com/termux/termux-app))
   * [SatStat](http://mvglasow.github.io/satstat/index.html) - Read device sensors. ([F-Droid](https://f-droid.org/packages/com.vonglasow.michael.satstat/), [Source Code](https://github.com/mvglasow/satstat))
+  * WhisperType - Free OSS Android dictation that keeps your keyboard; Gemini Live via your AI Studio key; no WhisperType servers. ([APK](https://github.com/whispertypeapp/WhisperType-Android/releases/tag/v1.0.0), [Source Code](https://github.com/whispertypeapp/WhisperType-Android))
 
 ### Keyboard
   * [AnySoftKeyboard](https://anysoftkeyboard.github.io/) - Keyboard with many customization options. ([F-Droid](https://f-droid.org/packages/com.menny.android.anysoftkeyboard/), [Source Code](https://github.com/AnySoftKeyboard/AnySoftKeyboard))
