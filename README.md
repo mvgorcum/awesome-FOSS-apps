@@ -90,6 +90,7 @@
 
 ## Media
   * [DroidShows](https://ltguillaume.github.io/DroidShows/) - Browse and track TV shows. ([F-Droid](https://f-droid.org/packages/nl.asymmetrics.droidshows/), [Source Code](https://github.com/ltGuillaume/DroidShows))
+  * [Fana Cumik](https://github.com/MasFana/FanaCumik-App) - Manga and webtoon reader. ([APK](https://github.com/MasFana/FanaCumik-App/releases/latest), [Source Code](https://github.com/MasFana/FanaCumik-App))
   * Metronome - Metronome app. ([F-Droid](https://f-droid.org/packages/tk.radioactivemineral.metronome/), [Source Code](https://github.com/waelk10/Metronome))
 
 ### Audio-/Videoplayer
