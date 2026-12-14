@@ -6,6 +6,7 @@
     - [SMS](#sms)
     - [E-Mail](#e-mail)
     - [Instant Messaging](#instant-messaging)
+    - [Chatbots](#chatbots)
   - [Files](#files)
       - [Backups](#backups)
       - [File manager](#file-manager)
@@ -68,6 +69,9 @@
   * [Signal](https://whispersystems.org/) - End-to-End encrypted messenger, needs phone number. ([non-free APK](https://signal.org/android/apk), [Source Code](https://github.com/WhisperSystems/Signal-Android))
   * [Telegram](https://telegram.org/) - Messenger, needs phone number. ([F-Droid](https://f-droid.org/packages/org.telegram.messenger/), [Source Code](https://github.com/Telegram-FOSS-Team/Telegram-FOSS))
   * [Wire](https://wire.com/) - End-to-End encrypted messenger, doesn't need a phone number. ([non-free APK](https://wire.com/en/download/), [Source Code](https://github.com/wireapp/wire-android))
+
+### Chatbots
+  * [yoio](https://yoio.is-a.software) - Brazilian open-source (MIT) rule-based chatbot, no AI: Yoio 3.0 Hummingbird, YIO-2 engine, v10.3 with the `chance` command. ([APK](https://yoio.is-a.software), [Source Code](https://github.com/bitchballout/yoio-bot))
 
 ## Files
 ### Backups
