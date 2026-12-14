@@ -203,6 +203,7 @@
   * Fennec F-Droid - Rebranded version of Firefox for F-Droid. ([F-Droid](https://f-droid.org/packages/org.mozilla.fennec_fdroid/), [Source Code](http://hg.mozilla.org/))
   * Firefox Klar - Private Mode browser, clear browser data with one tap. ([F-Droid](https://f-droid.org/packages/org.mozilla.klar/), [Source Code](https://github.com/mozilla-mobile/focus-android))
   * [GApps Browser](https://plus.google.com/u/0/118226948467140990198/posts/YVNFmADvAs4) - Provides WebView for Google Websites. ([F-Droid](https://f-droid.org/packages/com.tobykurien.google_news/), [Source Code](https://github.com/tobykurien/GoogleNews))
+  * [Noble Browser](https://harvatechs.github.io/Noble/) - DeGoogled Android browser replacing Chromium with the Ladybird engine. ([APK](https://github.com/harvatechs/Noble/releases), [Source Code](https://github.com/harvatechs/Noble))
   * [Wikipedia](https://www.mediawiki.org/wiki/Wikimedia_Apps) - Official Wikipedia Android app. ([F-Droid](https://f-droid.org/packages/org.wikipedia/), [Source Code](https://github.com/wikimedia/apps-android-wikipedia))
 
 ## Credits
