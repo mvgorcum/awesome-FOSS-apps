@@ -209,4 +209,3 @@
 ## Credits
 Inspired by other [awesome lists](https://github.com/Kickball/awesome-selfhosted).
 
-* 
