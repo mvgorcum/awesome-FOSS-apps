@@ -188,7 +188,8 @@
 
 ## Tools
   * [Termux](https://termux.com/) - Terminal emulator, addons available. ([F-Droid](https://f-droid.org/packages/com.termux/), [Source Code](https://github.com/termux/termux-app))
-  * [SatStat](http://mvglasow.github.io/satstat/index.html) - Read device sensors. ([F-Droid](https://f-droid.org/packages/com.vonglasow.michael.satstat/), [Source Code](https://github.com/mvglasow/satstat))
+  * [Mohnish Island](https://github.com/mohnish-ydv/mohnish-island) - Dynamic Island-style live activity pill for Android: music, calls, charging with live watts, timers, navigation, OTP pill and offline QR scanner. No INTERNET permission. ([APK](https://github.com/mohnish-ydv/mohnish-island/releases/latest), [Source Code](https://github.com/mohnish-ydv/mohnish-island))
+* [SatStat](http://mvglasow.github.io/satstat/index.html) - Read device sensors. ([F-Droid](https://f-droid.org/packages/com.vonglasow.michael.satstat/), [Source Code](https://github.com/mvglasow/satstat))
 
 ### Keyboard
   * [AnySoftKeyboard](https://anysoftkeyboard.github.io/) - Keyboard with many customization options. ([F-Droid](https://f-droid.org/packages/com.menny.android.anysoftkeyboard/), [Source Code](https://github.com/AnySoftKeyboard/AnySoftKeyboard))
@@ -207,3 +208,5 @@
 
 ## Credits
 Inspired by other [awesome lists](https://github.com/Kickball/awesome-selfhosted).
+
+* 
